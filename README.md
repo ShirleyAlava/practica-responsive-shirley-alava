@@ -37,9 +37,9 @@ practica-responsive-nombre-apellido/
 - Git y GitHub
 
 ## Datos del estudiante
-- **Nombre:** _Tu nombre y apellido_
+- **Nombre:** Shirley Stefania Alava Muñoz
 - **Asignatura:** Fundamentos de Sistemas Web — NRC 32802
 - **Docente:** Ing. Kevin Chuquitarco, Mgtr.
 
 ## Repositorio
-https://github.com/TU_USUARIO/practica-responsive-nombre-apellido
+https://github.com/ShirleyAlava/practica-responsive-shirley-alava.git
